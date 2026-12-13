@@ -1,0 +1,1224 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A smarter, calmer way to prepare for IELTS. Build your skills with focused practice, mock tests, and feedback."
+    />
+    <meta name="theme-color" content="#f7f8f4" />
+    <title>Bandwise — Your next band starts here</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" data-view="landing" aria-label="Bandwise home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5 22.5 12.2 15l4.3 4.2L27 8.5" />
+            <path d="M19.5 8.5H27V16" />
+          </svg>
+        </span>
+        <span>bandwise<span class="brand-period">.</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <button class="nav-link is-active" data-view="landing" type="button">Overview</button>
+        <button class="nav-link" data-view="writing" type="button">Writing AI</button>
+        <button class="nav-link" data-view="speaking" type="button">Speaking AI</button>
+        <button class="nav-link" data-view="reading" type="button">Reading Lab</button>
+        <button class="nav-link" data-view="listening" type="button">Listening Lab</button>
+        <button class="nav-link" data-view="planner" type="button">Study Plan</button>
+        <button class="nav-link" data-view="dashboard" type="button">Progress</button>
+      </nav>
+      <div class="header-actions">
+        <div class="member-pill" id="member-pill" style="display: none;">
+          <span class="member-pill-dot">✦</span>
+          <span id="member-pill-text">PRO Member</span>
+        </div>
+        <span class="auth-account-label" id="auth-account-label" hidden></span>
+        <button class="auth-open-button" id="auth-open-button" type="button">Sign in</button>
+        <button class="auth-signout-button" id="auth-signout-button" type="button" hidden>Sign out</button>
+        <a class="login-link" href="#payments" id="header-pricing-link">Pricing</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.4A8.4 8.4 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z" />
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+          </svg>
+        </button>
+        <button class="button button-dark button-small" data-open-practice type="button">
+          Start for free <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="view-panel is-active" id="view-landing">
+        <section class="hero section-wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Your IELTS prep, in one place</div>
+          <h1>Your next band<br />starts <span>here.</span></h1>
+          <p class="hero-description">
+            A clearer path to your IELTS goal. Practice with purpose, see where you’re improving,
+            and walk into test day feeling ready.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-dark" data-view="planner" type="button">
+              Build my study plan <span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+            <a class="text-link" href="#practice">
+              Explore practice <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <div class="social-proof">
+            <span class="proof-icon" aria-hidden="true">✦</span>
+            <div>
+              <strong>Made for steady progress</strong>
+              <p>Four skills, one clear path forward</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="A preview of your Bandwise study dashboard">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="sparkle sparkle-one">✳</div>
+          <div class="sparkle sparkle-two">✦</div>
+          <div class="dashboard-card">
+            <div class="dashboard-top">
+              <div>
+                <span class="dashboard-kicker">YOUR WEEKLY OVERVIEW</span>
+                <h2>Good morning, Alex <span>☀</span></h2>
+              </div>
+              <div class="streak-pill"><span>♨</span> 8 day streak</div>
+            </div>
+            <div class="goal-card">
+              <div class="goal-heading">
+                <div>
+                  <span class="card-overline">YOUR TARGET</span>
+                  <h3>Band 7.5</h3>
+                </div>
+                <span class="goal-icon">✦</span>
+              </div>
+              <div class="goal-track"><span></span></div>
+              <div class="goal-meta"><span>Current estimate <b>6.5</b></span><span>68% there</span></div>
+            </div>
+            <div class="dashboard-bottom">
+              <div class="week-card">
+                <div class="mini-card-heading">
+                  <span class="card-overline">THIS WEEK</span>
+                  <span class="week-count">4 <small>/ 5 days</small></span>
+                </div>
+                <div class="week-bars" aria-label="Study activity this week">
+                  <div class="week-day"><span class="bar bar-complete"></span><small>M</small></div>
+                  <div class="week-day"><span class="bar bar-complete"></span><small>T</small></div>
+                  <div class="week-day"><span class="bar bar-current"></span><small>W</small></div>
+                  <div class="week-day"><span class="bar bar-future"></span><small>T</small></div>
+                  <div class="week-day"><span class="bar bar-future"></span><small>F</small></div>
+                </div>
+              </div>
+              <div class="next-card">
+                <span class="next-icon">◷</span>
+                <div><span class="card-overline">UP NEXT · 12 MIN</span><strong>Reading: skimming</strong></div>
+                <span class="next-arrow" aria-hidden="true">↗</span>
+              </div>
+            </div>
+          </div>
+          <div class="score-float">
+            <span class="score-icon">↗</span>
+            <span><strong>+0.5 band</strong><small>in the last 30 days</small></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Bandwise at a glance">
+        <div class="trust-inner">
+          <span>MADE FOR YOUR IELTS JOURNEY</span>
+          <div><strong>4</strong> skills, one plan</div>
+          <i></i>
+          <div><strong>15 min</strong> daily sessions</div>
+          <i></i>
+          <div><strong>Anytime</strong> practice at your pace</div>
+        </div>
+      </section>
+
+      <section class="practice-section section-wrap" id="practice">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Practice that adds up</div>
+            <h2>One exam. <span>Four ways</span><br />to get better.</h2>
+          </div>
+          <p>Pick a skill and make today’s study session count. Every exercise is designed to fit into real life.</p>
+        </div>
+
+        <div class="exam-switch" role="group" aria-label="Choose your IELTS exam type">
+          <button class="exam-option is-active" data-exam="Academic" type="button" aria-pressed="true">Academic</button>
+          <button class="exam-option" data-exam="General Training" type="button" aria-pressed="false">General Training</button>
+          <span class="exam-note">Choose your test type</span>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card skill-listening">
+            <div class="skill-top"><span class="skill-icon">♫</span><span class="skill-number">01</span></div>
+            <h3>Listening</h3>
+            <p>Train your ear for accents, details, and the answers hiding in plain sight.</p>
+            <button class="skill-link" data-skill="Listening" type="button">Explore listening <span>↗</span></button>
+            <div class="card-art listening-art" aria-hidden="true">
+              <span class="soundwave wave-a"></span><span class="soundwave wave-b"></span><span class="soundwave wave-c"></span>
+              <span class="soundwave wave-d"></span><span class="soundwave wave-e"></span><span class="soundwave wave-f"></span>
+              <span class="soundwave wave-g"></span><span class="soundwave wave-h"></span><span class="soundwave wave-i"></span>
+              <span class="play-dot">▶</span>
+            </div>
+          </article>
+          <article class="skill-card skill-reading">
+            <div class="skill-top"><span class="skill-icon">▤</span><span class="skill-number">02</span></div>
+            <h3>Reading</h3>
+            <p>Build speed and confidence with question types that feel familiar on test day.</p>
+            <button class="skill-link" data-skill="Reading" type="button">Explore reading <span>↗</span></button>
+            <div class="card-art reading-art" aria-hidden="true">
+              <div class="paper-sheet"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="highlight-line"></div>
+              <span class="reading-check">✓</span>
+            </div>
+          </article>
+          <article class="skill-card skill-writing">
+            <div class="skill-top"><span class="skill-icon">✎</span><span class="skill-number">03</span></div>
+            <h3>Writing</h3>
+            <p>Turn ideas into clear, well-structured answers, one thoughtful draft at a time.</p>
+            <button class="skill-link" data-skill="Writing" type="button">Explore writing <span>↗</span></button>
+            <div class="card-art writing-art" aria-hidden="true">
+              <div class="writing-note">Your ideas,<br /><em>more clearly.</em></div>
+              <span class="pen-shape">╱</span>
+              <span class="writing-spark">✦</span>
+            </div>
+          </article>
+          <article class="skill-card skill-speaking">
+            <div class="skill-top"><span class="skill-icon">◖</span><span class="skill-number">04</span></div>
+            <h3>Speaking</h3>
+            <p>Find your flow, grow your vocabulary, and feel at ease speaking out loud.</p>
+            <button class="skill-link" data-skill="Speaking" type="button">Explore speaking <span>↗</span></button>
+            <div class="card-art speaking-art" aria-hidden="true">
+              <div class="speech-bubble">That’s a great point!</div>
+              <span class="bubble-tail"></span>
+              <div class="speaking-person"><span class="person-head"></span><span class="person-body"></span></div>
+              <span class="speaking-star">✦</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="method-section" id="how-it-works">
+        <div class="method-inner section-wrap">
+          <div class="method-visual" aria-hidden="true">
+            <div class="plan-card">
+              <div class="plan-header"><span>YOUR WEEKLY PLAN</span><span class="plan-menu">•••</span></div>
+              <div class="plan-progress"><span></span></div>
+              <div class="plan-progress-label"><span>3 of 5 sessions done</span><strong>60%</strong></div>
+              <div class="plan-task task-done"><span class="task-check">✓</span><div><strong>Listening practice</strong><small>Monday · 15 min</small></div><span class="task-status">Done</span></div>
+              <div class="plan-task task-done"><span class="task-check">✓</span><div><strong>Reading: true / false</strong><small>Tuesday · 20 min</small></div><span class="task-status">Done</span></div>
+              <div class="plan-task task-next"><span class="task-check"></span><div><strong>Writing task 2</strong><small>Today · 25 min</small></div><span class="task-status">Up next</span></div>
+              <div class="plan-task task-later"><span class="task-check"></span><div><strong>Speaking: part 2</strong><small>Tomorrow · 10 min</small></div></div>
+            </div>
+            <div class="plan-sticker">Little by little<br /><strong>adds up.</strong> ✳</div>
+          </div>
+          <div class="method-copy">
+            <div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> A plan that fits you</div>
+            <h2>Less guessing.<br /><span>More growing.</span></h2>
+            <p>Not sure what to study next? Tell us your goal and timeline. We’ll help you turn the big goal into small, doable steps.</p>
+            <ul class="benefit-list">
+              <li><span>✓</span> A study plan built around your target band</li>
+              <li><span>✓</span> Short practice sessions for your schedule</li>
+              <li><span>✓</span> Progress you can actually see</li>
+            </ul>
+            <button class="button button-lime" data-view="planner" type="button">Make my plan <span class="button-arrow">↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial-section section-wrap" id="why-bandwise">
+        <div class="testimonial-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Your goals, your pace</div>
+            <h2>Practice that<br /><span>fits your life.</span></h2>
+          </div>
+          <div class="testimonial-controls">
+            <button class="slider-button" id="testimonial-prev" type="button" aria-label="Previous benefit">←</button>
+            <button class="slider-button" id="testimonial-next" type="button" aria-label="Next benefit">→</button>
+          </div>
+        </div>
+        <div class="testimonial-window">
+          <div class="testimonial-track" id="testimonial-track">
+            <article class="testimonial-card">
+              <div class="testimonial-stars">01 · BUILD A HABIT</div>
+              <h3>Small sessions, steady progress</h3>
+              <p>Make room for focused practice in your day, without turning your whole schedule upside down.</p>
+              <div class="testimonial-person"><span class="testimonial-avatar avatar-maya">01</span><span><strong>Flexible sessions</strong><small>Designed for real life</small></span><span class="quote-mark">✦</span></div>
+            </article>
+            <article class="testimonial-card testimonial-card-green">
+              <div class="testimonial-stars">02 · FIND YOUR FOCUS</div>
+              <h3>Know what to work on next</h3>
+              <p>Keep all four skills moving with a clear next step, so studying feels less like guesswork.</p>
+              <div class="testimonial-person"><span class="testimonial-avatar avatar-jin">02</span><span><strong>A plan that adapts</strong><small>One step at a time</small></span><span class="quote-mark">✦</span></div>
+            </article>
+            <article class="testimonial-card testimonial-card-lilac">
+              <div class="testimonial-stars">03 · FEEL READY</div>
+              <h3>Build confidence through practice</h3>
+              <p>Get familiar with the format and question types before the day that matters.</p>
+              <div class="testimonial-person"><span class="testimonial-avatar avatar-sara">03</span><span><strong>Confidence, earned</strong><small>Practice at your pace</small></span><span class="quote-mark">✦</span></div>
+            </article>
+          </div>
+        </div>
+        <div class="slider-dots" aria-label="Choose a benefit">
+          <button class="slider-dot is-active" type="button" aria-label="Show benefit 1" aria-current="true"></button>
+          <button class="slider-dot" type="button" aria-label="Show benefit 2"></button>
+          <button class="slider-dot" type="button" aria-label="Show benefit 3"></button>
+        </div>
+      </section>
+
+      <section class="payment-section section-wrap" id="payments">
+        <div class="payment-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Flexible prep options</div>
+            <h2>Invest in your <span>next band.</span></h2>
+          </div>
+          <p>Choose the plan that fits your test date. Instant access to AI evaluations, examiners, and mock tests.</p>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid">
+          <!-- Starter Plan -->
+          <div class="pricing-card" data-plan="starter">
+            <div class="pricing-header">
+              <span class="plan-badge">Free</span>
+              <h3>Starter</h3>
+              <p class="plan-desc">For test takers exploring the IELTS format</p>
+              <div class="plan-price">
+                <span class="price-val">$0</span>
+                <span class="price-period">forever</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span> 1 AI Writing evaluation (Task 1 or 2)</li>
+              <li><span>✓</span> 1 AI Speaking interview session</li>
+              <li><span>✓</span> 1 Full Computer Reading mock test</li>
+              <li><span>✓</span> 1 Audio Listening mock test</li>
+              <li><span>✓</span> Basic band score report</li>
+            </ul>
+            <button class="button button-outline plan-select-btn" data-select-plan="starter" type="button">Start free</button>
+          </div>
+
+          <!-- Pro Monthly Plan (Featured) -->
+          <div class="pricing-card pricing-card-featured is-selected" data-plan="pro_monthly">
+            <div class="featured-ribbon">Most popular</div>
+            <div class="pricing-header">
+              <span class="plan-badge plan-badge-lime">Full AI Access</span>
+              <h3>Pro Prep</h3>
+              <p class="plan-desc">Comprehensive daily preparation for maximum score gains</p>
+              <div class="plan-price">
+                <span class="price-val" id="price-val-pro">$29</span>
+                <span class="price-period">/ month</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span> <strong>Unlimited</strong> AI Writing grading (Task 1 & 2)</li>
+              <li><span>✓</span> <strong>Unlimited</strong> Speaking Examiner sessions</li>
+              <li><span>✓</span> Sentence-by-sentence grammar & vocab upgrades</li>
+              <li><span>✓</span> High-band sample essays & cue card responses</li>
+              <li><span>✓</span> Full computer-delivered mock test suite</li>
+              <li><span>✓</span> Personalized countdown study roadmap</li>
+            </ul>
+            <button class="button button-dark plan-select-btn" data-select-plan="pro_monthly" type="button">Select Pro</button>
+          </div>
+
+          <!-- VIP Mastery Plan -->
+          <div class="pricing-card" data-plan="vip_quarterly">
+            <div class="pricing-header">
+              <span class="plan-badge plan-badge-gold">Best Value</span>
+              <h3>VIP Mastery</h3>
+              <p class="plan-desc">Complete 3-month pass with priority grading</p>
+              <div class="plan-price">
+                <span class="price-val" id="price-val-vip">$79</span>
+                <span class="price-period">one-time · 3 months</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><span>✓</span> <strong>Everything in Pro Prep</strong></li>
+              <li><span>✓</span> 3 full months unlimited access</li>
+              <li><span>✓</span> Priority ultra-fast AI evaluations</li>
+              <li><span>✓</span> Downloadable PDF Diagnostic Reports</li>
+              <li><span>✓</span> Detailed IELTS band-descriptor practice rubric</li>
+              <li><span>✓</span> 1-on-1 IELTS strategic study advice</li>
+            </ul>
+            <button class="button button-outline plan-select-btn" data-select-plan="vip_quarterly" type="button">Select VIP</button>
+          </div>
+        </div>
+
+        <div class="checkout-panel" id="checkout-panel">
+          <div class="checkout-status-bar" id="checkout-status-bar" style="display: none;">
+            <div class="status-icon">🎉</div>
+            <div class="status-info">
+              <h4 id="status-title">Membership Active</h4>
+              <p id="status-desc">You have unlocked Pro Prep features.</p>
+            </div>
+            <button class="button button-small button-outline" id="reset-sub-btn" type="button" title="Switch or reset for testing">Manage Plan</button>
+          </div>
+
+          <div class="payment-methods" aria-label="Payment methods available through Stripe">
+            <span class="payment-method"><span class="payment-logo card-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18m-14 5h4" /></svg></span>Cards</span>
+            <span class="payment-method"><span class="payment-logo apple-logo" aria-hidden="true">Pay</span>Apple Pay</span>
+            <span class="payment-method"><span class="payment-logo google-logo" aria-hidden="true">G</span>Google Pay</span>
+            <span class="payment-badge-mode" id="payment-mode-badge">⚡ Secure Stripe Checkout</span>
+            <span class="payment-availability">Available methods depend on your device and region.</span>
+          </div>
+
+          <div class="checkout-action">
+            <div class="checkout-product">
+              <span class="card-overline">SELECTED SUBSCRIPTION</span>
+              <strong id="checkout-product-name">Pro Prep (Monthly) · $29.00 / month</strong>
+              <small id="checkout-product-desc" style="display:block; color:#88948b; font-size:11px; margin-top:3px;">Cancel anytime from your account settings.</small>
+            </div>
+            <button class="button button-dark" id="checkout-button" type="button">
+              Continue to secure checkout <span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <p class="payment-note" id="payment-note" role="status" aria-live="polite">
+            Checkout runs securely via Stripe. Your card details are never stored on this website.
+          </p>
+        </div>
+        </section>
+      </div><!-- /#view-landing -->
+
+      <!-- ========================================== -->
+      <!-- VIEW 1: AI WRITING STUDIO                 -->
+      <!-- ========================================== -->
+      <section class="view-panel" id="view-writing" hidden>
+        <div class="module-wrap section-wrap">
+          <div class="module-topbar">
+            <div>
+              <span class="module-kicker"><span class="eyebrow-dot"></span> AI WRITING STUDIO</span>
+              <h2>Instant IELTS Essay Evaluation & Scoring</h2>
+            </div>
+            <div class="module-timer-badge">
+              <span class="timer-icon">◷</span>
+              <span id="writing-timer">40:00</span>
+              <button class="timer-btn" id="writing-timer-toggle" type="button" title="Start/Pause Timer">▶</button>
+              <button class="timer-btn" id="writing-timer-reset" type="button" title="Reset Timer">↺</button>
+            </div>
+          </div>
+
+          <div class="module-prompt-box">
+            <div class="prompt-meta">
+              <label for="writing-topic-select" class="prompt-select-label">Select IELTS Question:</label>
+              <select id="writing-topic-select" class="topic-select">
+                <option value="w-task2-community-service">Task 2: Compulsory Community Service for High School</option>
+                <option value="w-task1-acad-renewable-energy">Task 1 (Academic): Renewable Electricity Generation</option>
+                <option value="w-task1-gen-hotel-item">Task 1 (General): Formal Letter - Left Item at Hotel</option>
+              </select>
+              <span class="prompt-badge" id="writing-type-badge">Task 2 (Essay)</span>
+              <span class="prompt-badge prompt-badge-gray" id="writing-minwords-badge">Min 250 words</span>
+            </div>
+            <div class="prompt-content" id="writing-prompt-text">
+              Loading prompt…
+            </div>
+          </div>
+
+          <div class="editor-container">
+            <div class="editor-header">
+              <span class="editor-label">Your Response</span>
+              <div class="editor-stats">
+                <span id="word-count-display"><b>0</b> words</span>
+                <span class="stat-divider">·</span>
+                <span id="word-count-status" class="status-under">250 words remaining</span>
+              </div>
+            </div>
+            <textarea
+              id="writing-input"
+              class="writing-textarea"
+              placeholder="Type or paste your IELTS essay here. Focus on paragraph structure, diverse vocabulary, and cohesive devices…"
+              rows="14"
+            ></textarea>
+            <div class="editor-footer">
+              <div class="editor-hints">
+                <span>💡 <b>Tip:</b> Include a clear introduction, 2 body paragraphs, and a balanced conclusion.</span>
+              </div>
+              <div class="editor-actions">
+                <button class="button button-outline button-small" id="writing-sample-btn" type="button">
+                View sample answer ✦
+                </button>
+                <button class="button button-outline button-small" id="writing-clear-btn" type="button">
+                  Clear
+                </button>
+                <button class="button button-dark" id="writing-submit-btn" type="button">
+                  Get writing feedback <span class="button-arrow">↗</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Evaluation Result Card (Hidden until submitted) -->
+          <div class="ai-report-card" id="writing-report" style="display: none;">
+            <div class="report-header">
+              <div>
+                <span class="report-kicker">WRITING PRACTICE REVIEW</span>
+                <h3>Your IELTS Writing Feedback</h3>
+              </div>
+              <div class="overall-band-pill">
+                <span>PRACTICE ESTIMATE</span>
+                <strong id="writing-overall-band">7.0</strong>
+              </div>
+            </div>
+            <p class="sample-score-note">Automated practice feedback only; this is not an official IELTS score.</p>
+            <p class="coach-summary" id="writing-coach-summary"></p>
+            <p class="coach-joke" id="writing-coach-joke"></p>
+            <div class="criteria-grid">
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Task Response</span>
+                  <strong class="criterion-score" id="score-tr">7.0</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-tr">Feedback loading…</p>
+              </div>
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Coherence & Cohesion</span>
+                  <strong class="criterion-score" id="score-cc">7.0</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-cc">Feedback loading…</p>
+              </div>
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Lexical Resource</span>
+                  <strong class="criterion-score" id="score-lr">7.0</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-lr">Feedback loading…</p>
+              </div>
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Grammar & Accuracy</span>
+                  <strong class="criterion-score" id="score-gra">7.0</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-gra">Feedback loading…</p>
+              </div>
+            </div>
+
+            <!-- Master Examiner Mentor Letter -->
+            <div class="mentor-letter-card" id="writing-mentor-letter">
+              <div class="mentor-badge-bar">
+                <span class="mentor-avatar">👨‍🏫</span>
+                <div>
+                  <strong>Master Examiner's Teaching Commentary</strong>
+                  <small>Personalized diagnostic feedback</small>
+                </div>
+              </div>
+              <p class="mentor-letter-text" id="writing-mentor-note">
+                Feedback loading…
+              </p>
+            </div>
+
+            <!-- Paragraph Clinic -->
+            <div class="paragraph-clinic-card" id="paragraph-clinic-box">
+              <h4>Paragraph-by-paragraph feedback & revision examples</h4>
+              <p class="clinic-sub">Review the structure of each paragraph and compare it with a sample revision:</p>
+              <div class="clinic-list" id="paragraph-clinic-list">
+                <!-- Injected via app.js -->
+              </div>
+            </div>
+
+            <div class="suggestions-box">
+              <h4>Sentence-by-Sentence AI Suggestions & Upgrades</h4>
+              <div class="suggestions-list" id="writing-suggestions-list">
+                <!-- Injected via app.js -->
+              </div>
+            </div>
+
+            <!-- Ask Mentor Q&A -->
+            <div class="mentor-qna-card">
+              <h4>💬 Ask Your IELTS Mentor a Question</h4>
+              <p style="font-size:12px; color:#5d6d62; margin-bottom:12px;">Need clarification on your score or vocabulary? Ask your mentor anything:</p>
+              <div class="qna-input-row">
+                <input type="text" id="mentor-question-input" placeholder="e.g. How can I improve my Thesis Statement? or Give me 3 collocations for this topic…" class="input-blank" />
+                <button class="button button-dark button-small" id="mentor-ask-btn" type="button">Ask Mentor ↗</button>
+              </div>
+              <div class="mentor-answer-box" id="mentor-answer-box" style="display: none;">
+                <strong>👨‍🏫 Mentor's Advice:</strong>
+                <p id="mentor-answer-text"></p>
+              </div>
+            </div>
+
+            <div class="model-accordion" id="writing-model-box" style="display: none;">
+              <h4>Sample answer comparison</h4>
+              <div class="model-text" id="writing-model-text"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- VIEW 2: AI SPEAKING ROOM                   -->
+      <!-- ========================================== -->
+      <section class="view-panel" id="view-speaking" hidden>
+        <div class="module-wrap section-wrap">
+          <div class="module-topbar">
+            <div>
+              <span class="module-kicker"><span class="eyebrow-dot"></span> AI SPEAKING EXAMINER</span>
+              <h2>IELTS Speaking Practice</h2>
+              <div class="speaking-mode-controls" role="group" aria-label="Choose speaking practice mode">
+                <button class="speaking-mode-button is-active" data-speaking-mode="guided" type="button" aria-pressed="true">Guided practice</button>
+                <button class="speaking-mode-button" data-speaking-mode="exam" type="button" aria-pressed="false">Mock exam</button>
+              </div>
+              <p class="speaking-mode-description" id="speaking-mode-description">
+                Start once to hear each question and begin recording automatically. Guided practice gives feedback after every answer.
+              </p>
+            </div>
+            <div class="speaking-parts-nav">
+              <button class="part-pill is-active" data-speaking-part="1" type="button">Part 1: Introduction</button>
+              <button class="part-pill" data-speaking-part="2" type="button">Part 2: Cue Card</button>
+              <button class="part-pill" data-speaking-part="3" type="button">Part 3: Discussion</button>
+            </div>
+          </div>
+
+          <div class="examiner-stage">
+            <div class="examiner-avatar-box">
+              <div class="examiner-avatar">
+                <span>✦</span>
+              </div>
+              <div class="examiner-title">
+                <strong>Preppy · IELTS Speaking Coach</strong>
+                <small id="examiner-status-text">Ready to begin interview</small>
+              </div>
+              <div class="examiner-audio-wave" id="examiner-wave">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="examiner-speech-bubble" id="examiner-question-box">
+              <p id="examiner-question-text">
+                "Good morning. Can you tell me your full name and what I should call you?"
+              </p>
+              <button class="button button-small button-outline" id="examiner-speak-btn" type="button">
+                🔊 Repeat question
+              </button>
+            </div>
+
+            <div class="speaking-session-controls">
+              <button class="button button-dark button-small" id="start-speaking-session-btn" type="button">Start interview</button>
+              <button class="button button-outline button-small" id="end-speaking-session-btn" type="button" hidden>End session</button>
+              <span class="speaking-session-hint">Mock Exam streams microphone audio to Google Gemini for live conversation and scoring; raw audio is discarded after scoring. Guided Practice supports browser transcription.</span>
+            </div>
+
+            <div class="speaking-chat-log" id="speaking-chat-log" role="log" aria-label="Interview conversation" aria-live="polite"></div>
+
+            <form class="speaking-ask-form" id="speaking-ask-form">
+              <label class="sr-only" for="speaking-ask-input">Ask about your speaking feedback</label>
+              <input id="speaking-ask-input" type="text" maxlength="500" placeholder="Ask: Why did I get this band? How can I improve?" autocomplete="off" />
+              <button class="button button-outline button-small" id="speaking-ask-btn" type="submit">Ask coach</button>
+            </form>
+
+            <div class="live-coaching-card" id="live-coaching-card" style="display: none;" aria-live="polite">
+              <div class="coaching-topbar">
+                <span class="coaching-badge">Speaking feedback for this answer</span>
+                <span class="coaching-tag">Guided practice</span>
+              </div>
+              <div class="coaching-reaction" id="coaching-reaction">
+                Thanks for sharing your response.
+              </div>
+              <p class="speaking-score-disclaimer">Local transcript-based practice estimates only. Pronunciation is not assessed because this version does not analyse audio.</p>
+              <div class="speaking-turn-score-grid">
+                <div><span>Overall</span><strong id="turn-overall-band">—</strong></div>
+                <div><span>Fluency & Coherence</span><strong id="turn-score-fc">—</strong></div>
+                <div><span>Lexical Resource</span><strong id="turn-score-lr">—</strong></div>
+                <div><span>Grammar</span><strong id="turn-score-gra">—</strong></div>
+                <div><span>Pronunciation</span><strong id="turn-score-pronunciation">Not assessed</strong></div>
+              </div>
+              <p id="turn-coach-summary" class="turn-coach-summary"></p>
+              <div class="speaking-turn-feedback-grid">
+                <section>
+                  <h4>Sentence corrections</h4>
+                  <p id="turn-mistakes-empty" class="turn-feedback-empty">No clear correction found by the local checker.</p>
+                  <ul id="turn-mistakes-list"></ul>
+                </section>
+                <section>
+                  <h4>Tips for a higher band</h4>
+                  <ul id="turn-tips-list"></ul>
+                </section>
+              </div>
+              <details class="speaking-sample-answer">
+                <summary id="turn-sample-title">Band 8–9 style sample answer</summary>
+                <p id="turn-sample-answer"></p>
+                <small id="turn-sample-note">Illustrative practice material, not an official score or answer.</small>
+              </details>
+              <p class="coach-joke" id="speaking-coach-joke"></p>
+            </div>
+
+            <!-- Cue Card Display (Only shown in Part 2) -->
+            <div class="cue-card-box" id="cue-card-box" style="display: none;">
+              <div class="cue-card-header">
+                <span>CUE CARD · 1 MINUTE TO PREPARE, 1–2 MINUTES TO SPEAK</span>
+                <div class="cue-timer-wrap">
+                  <span id="cue-timer-label">Preparation Time:</span>
+                  <strong id="cue-timer-val">01:00</strong>
+                  <button class="timer-btn" id="cue-timer-btn" type="button" aria-label="Start the one-minute preparation timer">▶</button>
+                </div>
+                <span class="cue-speaking-time">Speaking time: <strong id="cue-speaking-timer-val">02:00</strong></span>
+              </div>
+              <h4 id="cue-prompt-title">Describe an important decision you made that had a positive impact on your life.</h4>
+              <ul id="cue-bullet-points">
+                <li>What the decision was and when you made it</li>
+                <li>What options or alternatives you considered</li>
+                <li>Why making this choice was challenging or significant</li>
+                <li>And explain how this decision positively influenced your path.</li>
+              </ul>
+              <textarea
+                class="cue-notes"
+                id="cue-notes-input"
+                placeholder="Jot down a few keywords. Avoid writing a full script."
+                rows="3"
+              ></textarea>
+            </div>
+
+            <div class="student-response-panel">
+              <div class="mic-controls">
+                <button class="mic-button" id="mic-toggle-btn" type="button" aria-label="Toggle voice recording">
+                  <span class="mic-icon">🎙️</span>
+                  <span class="mic-label" id="mic-status-label">Click to Speak</span>
+                </button>
+                <div class="speech-live-stats">
+                  <span>Duration: <b id="speech-duration">00:00</b></span>
+                  <span>·</span>
+                  <span>Live Transcript</span>
+                </div>
+              </div>
+
+              <textarea
+                id="speaking-transcript-input"
+                class="speaking-transcript-area"
+                placeholder="Use the microphone for a live transcript, or type your answer here…"
+                rows="4"
+              ></textarea>
+
+              <div class="speaking-actions">
+                <button class="button button-outline button-small" id="next-question-btn" type="button">
+                  Next Question →
+                </button>
+                <button class="button button-dark" id="speaking-evaluate-btn" type="button">
+                  Review my practice estimate <span class="button-arrow">↗</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Speaking Evaluation Report (Hidden until evaluated) -->
+          <div class="ai-report-card" id="speaking-report" style="display: none;">
+            <div class="report-header">
+              <div>
+                <span class="report-kicker">SPEAKING PRACTICE REVIEW</span>
+                <h3>Your speaking feedback</h3>
+              </div>
+              <div class="overall-band-pill">
+                <span>PRACTICE ESTIMATE</span>
+                <strong id="speaking-overall-band">6.5</strong>
+              </div>
+            </div>
+            <p class="speaking-estimate-note">
+              Unofficial practice estimate. Mock Exam evaluates all four criteria from conversation audio; Guided Practice uses transcript-based estimates.
+            </p>
+            <p class="coach-summary" id="speaking-report-coach-summary"></p>
+            <p class="coach-joke" id="speaking-report-joke"></p>
+
+            <div class="criteria-grid">
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Fluency & Coherence</span>
+                  <strong class="criterion-score" id="score-fc">6.5</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-fc">Pacing and speech rhythm feedback.</p>
+              </div>
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Lexical Resource</span>
+                  <strong class="criterion-score" id="score-sp-lr">7.0</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-sp-lr">Vocabulary feedback.</p>
+              </div>
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Grammar & Accuracy</span>
+                  <strong class="criterion-score" id="score-sp-gra">6.5</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-sp-gra">Sentence structure feedback.</p>
+              </div>
+              <div class="criterion-card">
+                <div class="criterion-top">
+                  <span class="criterion-name">Pronunciation</span>
+                  <strong class="criterion-score" id="score-pr">7.0</strong>
+                </div>
+                <p class="criterion-feedback" id="feedback-pr">Cadence and clarity feedback.</p>
+              </div>
+            </div>
+
+            <div class="speaking-metrics-row">
+              <div class="mini-stat">
+                <span>Recorded speaking rate</span>
+                <strong id="sp-wpm">110 WPM</strong>
+              </div>
+              <div class="mini-stat">
+                <span>Filler Sounds</span>
+                <strong id="sp-fillers">1 detected</strong>
+              </div>
+              <div class="mini-stat">
+                <span>Total Words</span>
+                <strong id="sp-wordcount">124 words</strong>
+              </div>
+            </div>
+
+            <div class="feedback-columns">
+              <div class="feedback-col">
+                <h4 style="color:#57882d;">✓ Key Strengths</h4>
+                <ul id="sp-strengths-list"></ul>
+              </div>
+              <div class="feedback-col">
+                <h4 style="color:#b26f28;">▲ Priorities for Next Band</h4>
+                <ul id="sp-improvements-list"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- VIEW 3: COMPUTER-DELIVERED READING LAB     -->
+      <!-- ========================================== -->
+      <section class="view-panel" id="view-reading" hidden>
+        <div class="module-wrap section-wrap reading-screen">
+          <div class="module-topbar">
+            <div>
+              <span class="module-kicker"><span class="eyebrow-dot"></span> COMPUTER-DELIVERED IELTS SIMULATION</span>
+              <h2>Reading Test Lab</h2>
+            </div>
+            <div class="reading-controls-bar">
+              <button class="button button-outline button-small" id="reading-highlight-btn" type="button">
+                🖍️ Highlight Selection
+              </button>
+              <div class="module-timer-badge">
+                <span class="timer-icon">◷</span>
+                <span id="reading-timer">20:00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Split Screen Exam Interface -->
+          <div class="split-exam-grid">
+            <!-- Left Pane: Passage -->
+            <div class="exam-pane passage-pane" id="passage-pane">
+              <div class="pane-header">
+                <span class="pane-tag">READING PASSAGE</span>
+                <h3 id="reading-passage-title">The Secret Life of Urban Forests</h3>
+              </div>
+              <div class="passage-text" id="reading-passage-text">
+                <!-- Text loaded from the Django practice-data API -->
+              </div>
+            </div>
+
+            <!-- Right Pane: Questions -->
+            <div class="exam-pane questions-pane" id="questions-pane">
+              <div class="pane-header">
+                <span class="pane-tag">QUESTIONS 1 – 6</span>
+                <span>Review all items before submitting</span>
+              </div>
+              <form id="reading-questions-form" class="questions-list">
+                <!-- Injected via app.js -->
+              </form>
+            </div>
+          </div>
+
+          <!-- Bottom Question Palette & Actions -->
+          <div class="exam-bottom-bar">
+            <div class="question-palette" id="reading-palette">
+              <span class="palette-label">Question Navigator:</span>
+              <button type="button" class="palette-btn" data-q="r1">1</button>
+              <button type="button" class="palette-btn" data-q="r2">2</button>
+              <button type="button" class="palette-btn" data-q="r3">3</button>
+              <button type="button" class="palette-btn" data-q="r4">4</button>
+              <button type="button" class="palette-btn" data-q="r5">5</button>
+              <button type="button" class="palette-btn" data-q="r6">6</button>
+            </div>
+            <div class="palette-actions">
+              <button class="button button-outline button-small" id="reading-reset-btn" type="button">Reset</button>
+              <button class="button button-dark" id="reading-submit-btn" type="button">Submit Test for Grading ↗</button>
+            </div>
+          </div>
+
+          <!-- Reading Score Modal / Card -->
+          <div class="ai-report-card" id="reading-results-card" style="display: none;">
+            <div class="report-header">
+              <div>
+                <span class="report-kicker">READING TEST RESULTS</span>
+                <h3>Instant Diagnostic Score</h3>
+              </div>
+              <div class="overall-band-pill">
+                <span>SAMPLE ESTIMATE</span>
+                <strong id="reading-band-score">8.0</strong>
+              </div>
+            </div>
+            <div class="reading-score-summary">
+              <div class="score-pill-big">
+                <span id="reading-raw-score">5 / 6 Correct</span>
+                <small id="reading-accuracy">(83% Accuracy)</small>
+              </div>
+              <p id="reading-coach-summary">Your coach's question-by-question notes will appear below.</p>
+            </div>
+            <p class="sample-score-note">A six-question practice sample is too short to produce an official IELTS band score.</p>
+            <p class="coach-joke" id="reading-coach-joke"></p>
+            <div class="answers-review-list" id="reading-review-list">
+              <!-- Injected dynamically -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- VIEW 4: AUDIO LISTENING LAB                -->
+      <!-- ========================================== -->
+      <section class="view-panel" id="view-listening" hidden>
+        <div class="module-wrap section-wrap">
+          <div class="module-topbar">
+            <div>
+              <span class="module-kicker"><span class="eyebrow-dot"></span> IELTS LISTENING SIMULATION</span>
+              <h2>Audio-Driven Listening Lab</h2>
+            </div>
+            <div class="listening-audio-player">
+              <button class="button button-dark button-small" id="listening-play-btn" type="button">
+                ▶ Play Audio Track
+              </button>
+              <span id="listening-audio-time">00:00 / 02:30</span>
+              <div class="audio-wave-anim" id="listening-wave">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="listening-test-box">
+            <div class="test-instruction-strip">
+              <span>🎧 <b>Instructions:</b> Listen to the recording and answer the questions below as you listen. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.</span>
+            </div>
+
+            <form id="listening-form" class="listening-form">
+              <!-- Section 1 -->
+              <div class="listening-section-card">
+                <div class="section-badge-bar">
+                  <span class="card-overline">SECTION 1</span>
+                  <h4>Greenfield Health & Racquet Club Membership Form</h4>
+                </div>
+                <div class="fill-form-grid">
+                  <div class="form-field-row">
+                    <label>1. Customer Surname:</label>
+                    <input type="text" id="lis-q1" placeholder="Type answer…" class="input-blank" />
+                  </div>
+                  <div class="form-field-row">
+                    <label>2. Address: 48 ________ Avenue:</label>
+                    <input type="text" id="lis-q2" placeholder="Type street name…" class="input-blank" />
+                  </div>
+                  <div class="form-field-row">
+                    <label>3. Selected Package: ________ Tier (£45/mo):</label>
+                    <input type="text" id="lis-q3" placeholder="Type tier name…" class="input-blank" />
+                  </div>
+                  <div class="form-field-row">
+                    <label>4. Weekend Closing Time: ________ PM:</label>
+                    <input type="text" id="lis-q4" placeholder="e.g. 8:30…" class="input-blank" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Section 2 -->
+              <div class="listening-section-card">
+                <div class="section-badge-bar">
+                  <span class="card-overline">SECTION 2</span>
+                  <h4>Campus Sustainability Initiative</h4>
+                </div>
+                <div class="fill-form-grid">
+                  <div class="form-field-row">
+                    <label>5. Estimated Solar Contribution: ________% of peak demand:</label>
+                    <input type="text" id="lis-q5" placeholder="Number only…" class="input-blank" />
+                  </div>
+                  <div class="form-field-row">
+                    <label>6. Student Mobile App Name: ________:</label>
+                    <input type="text" id="lis-q6" placeholder="Name of app…" class="input-blank" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="listening-submit-bar">
+                <button class="button button-outline" id="listening-transcript-toggle" type="button">
+                  Toggle Audio Script 📜
+                </button>
+                <button class="button button-dark" id="listening-submit-btn" type="button">
+                  Grade My Listening Test ↗
+                </button>
+              </div>
+            </form>
+
+            <div class="transcript-drawer" id="listening-transcript-drawer" style="display: none;">
+              <h4>Complete Audio Transcript & Answer Citations</h4>
+              <div class="transcript-content" id="listening-transcript-text">
+                <!-- Transcript injected here -->
+              </div>
+            </div>
+
+            <!-- Listening Score Card -->
+            <div class="ai-report-card" id="listening-results-card" style="display: none;">
+              <div class="report-header">
+                <div>
+                  <span class="report-kicker">LISTENING RESULTS</span>
+                  <h3>Listening Section Score</h3>
+                </div>
+                <div class="overall-band-pill">
+                  <span>SAMPLE ESTIMATE</span>
+                  <strong id="listening-band-score">8.5</strong>
+                </div>
+              </div>
+              <p class="sample-score-note">This short practice set is not a full IELTS Listening test or official band conversion.</p>
+              <p class="coach-summary" id="listening-coach-summary"></p>
+              <p class="coach-joke" id="listening-coach-joke"></p>
+              <div class="listening-answers-breakdown" id="listening-breakdown-list">
+                <!-- Injected via app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- VIEW 5: AI STUDY PLANNER                   -->
+      <!-- ========================================== -->
+      <section class="view-panel" id="view-planner" hidden>
+        <div class="module-wrap section-wrap">
+          <div class="module-topbar">
+            <div>
+              <span class="module-kicker"><span class="eyebrow-dot"></span> ADAPTIVE ROADMAP</span>
+              <h2>Your Custom IELTS Study Plan</h2>
+            </div>
+            <button class="button button-lime button-small" id="planner-regenerate-btn" type="button">
+              Re-generate Plan ↻
+            </button>
+          </div>
+
+          <div class="planner-setup-card">
+            <h3>Set Your IELTS Target Parameters</h3>
+            <div class="planner-inputs-grid">
+              <div class="plan-input-group">
+                <label for="plan-curr-band">Current Estimate Band:</label>
+                <select id="plan-curr-band" class="topic-select">
+                  <option value="5.5">Band 5.5 (Modest)</option>
+                  <option value="6.0" selected>Band 6.0 (Competent)</option>
+                  <option value="6.5">Band 6.5 (Competent +)</option>
+                  <option value="7.0">Band 7.0 (Good)</option>
+                </select>
+              </div>
+
+              <div class="plan-input-group">
+                <label for="plan-target-band">Target Goal Band:</label>
+                <select id="plan-target-band" class="topic-select">
+                  <option value="7.0">Band 7.0</option>
+                  <option value="7.5" selected>Band 7.5</option>
+                  <option value="8.0">Band 8.0</option>
+                  <option value="8.5">Band 8.5</option>
+                </select>
+              </div>
+
+              <div class="plan-input-group">
+                <label for="plan-weeks">Weeks to Test Date:</label>
+                <select id="plan-weeks" class="topic-select">
+                  <option value="2">2 Weeks (Crash Course)</option>
+                  <option value="4" selected>4 Weeks (Recommended)</option>
+                  <option value="8">8 Weeks (Comprehensive)</option>
+                </select>
+              </div>
+
+              <div class="plan-input-group">
+                <label for="plan-weak-skill">Focus Area / Weakest Module:</label>
+                <select id="plan-weak-skill" class="topic-select">
+                  <option value="writing" selected>Writing (Task 1 & 2)</option>
+                  <option value="speaking">Speaking (Fluency & Vocab)</option>
+                  <option value="reading">Reading (Speed & True/False)</option>
+                  <option value="listening">Listening (Form Fill & Sections)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="planner-output-container" id="planner-output-container">
+            <!-- Weekly roadmap cards dynamically rendered here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- VIEW 6: MY PROGRESS DASHBOARD              -->
+      <!-- ========================================== -->
+      <section class="view-panel" id="view-dashboard" hidden>
+        <div class="module-wrap section-wrap">
+          <div class="module-topbar">
+            <div>
+              <span class="module-kicker"><span class="eyebrow-dot"></span> PERFORMANCE TRACKER</span>
+              <h2>Candidate Study Dashboard</h2>
+            </div>
+            <div class="streak-pill"><span>♨</span> 8 day streak</div>
+          </div>
+
+          <div class="dashboard-stats-grid">
+            <div class="dash-stat-card">
+              <span class="card-overline">CURRENT ESTIMATED BAND</span>
+              <h3 id="dash-curr-band">7.0</h3>
+              <p>Based on recent Writing & Mock test scores</p>
+            </div>
+            <div class="dash-stat-card">
+              <span class="card-overline">TARGET GOAL</span>
+              <h3>Band 7.5</h3>
+              <p>Target exam date in 28 days</p>
+            </div>
+            <div class="dash-stat-card">
+              <span class="card-overline">PRACTICE SESSIONS DONE</span>
+              <h3 id="dash-sessions-count">14</h3>
+              <p>Across all 4 IELTS skill modules</p>
+            </div>
+          </div>
+
+          <div class="dash-action-cards">
+            <div class="dash-action-card">
+              <span class="dash-action-icon">✎</span>
+              <div>
+                <strong>Writing Studio</strong>
+                <p>Task 2 opinion essay feedback ready</p>
+              </div>
+              <button class="button button-small button-outline" data-view="writing" type="button">Open Studio ↗</button>
+            </div>
+            <div class="dash-action-card">
+              <span class="dash-action-icon">◖</span>
+              <div>
+                <strong>Speaking Examiner</strong>
+                <p>Practice Part 2 cue cards with voice AI</p>
+              </div>
+              <button class="button button-small button-outline" data-view="speaking" type="button">Start Interview ↗</button>
+            </div>
+            <div class="dash-action-card">
+              <span class="dash-action-icon">▤</span>
+              <div>
+                <strong>Reading Lab</strong>
+                <p>Complete computer mock test</p>
+              </div>
+              <button class="button button-small button-outline" data-view="reading" type="button">Launch Lab ↗</button>
+            </div>
+            <div class="dash-action-card">
+              <span class="dash-action-icon">♫</span>
+              <div>
+                <strong>Listening Lab</strong>
+                <p>Improve audio note-taking accuracy</p>
+              </div>
+              <button class="button button-small button-outline" data-view="listening" type="button">Listen Now ↗</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Bandwise home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 22.5 12.2 15l4.3 4.2L27 8.5" /><path d="M19.5 8.5H27V16" /></svg></span>
+        <span>bandwise<span class="brand-period">.</span></span>
+      </a>
+      <span>Made for the next version of you.</span>
+      <div class="footer-links"><a href="#practice">Practice</a><a href="#how-it-works">About</a><a href="#payments">Payments</a><a href="mailto:hello@bandwise.example">Contact</a></div>
+      <span class="copyright">© 2026 Bandwise</span>
+    </footer>
+
+    <div class="modal-backdrop" id="auth-modal" hidden>
+      <section class="practice-modal auth-modal-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <button class="modal-close" id="auth-close-button" type="button" aria-label="Close dialog">×</button>
+        <div class="modal-icon">✦</div>
+        <span class="card-overline">YOUR BANDWISE ACCOUNT</span>
+        <h2 id="auth-title">Sign in</h2>
+        <p id="auth-description">Sign in to continue to your secure account.</p>
+        <p class="auth-feedback" id="auth-feedback" role="status" aria-live="polite" hidden></p>
+
+        <form class="auth-form" id="auth-login-form">
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="150" required /></label>
+          <label>Password<input name="password" type="password" autocomplete="current-password" maxlength="256" required /></label>
+          <button class="button button-dark" type="submit">Sign in</button>
+          <div class="auth-form-links">
+            <button type="button" data-auth-view="register">Create account</button>
+            <button type="button" data-auth-view="reset-request">Forgot password?</button>
+          </div>
+        </form>
+
+        <form class="auth-form" id="auth-register-form" hidden>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="150" required /></label>
+          <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="256" required /></label>
+          <small>We’ll email you a verification code. Passwords must be at least 8 characters and not commonly used.</small>
+          <button class="button button-dark" type="submit">Create account</button>
+          <div class="auth-form-links"><button type="button" data-auth-view="login">Already have an account? Sign in</button></div>
+        </form>
+
+        <form class="auth-form" id="auth-verify-form" hidden>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="150" required /></label>
+          <label>Verification code<input name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required /></label>
+          <button class="button button-dark" type="submit">Verify email</button>
+          <div class="auth-form-links">
+            <button type="button" id="auth-resend-verification">Send a new code</button>
+            <button type="button" data-auth-view="login">Back to sign in</button>
+          </div>
+        </form>
+
+        <form class="auth-form" id="auth-reset-request-form" hidden>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="150" required /></label>
+          <button class="button button-dark" type="submit">Email recovery code</button>
+          <div class="auth-form-links"><button type="button" data-auth-view="login">Back to sign in</button></div>
+        </form>
+
+        <form class="auth-form" id="auth-reset-confirm-form" hidden>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="150" required /></label>
+          <label>Recovery code<input name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required /></label>
+          <label>New password<input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="256" required /></label>
+          <button class="button button-dark" type="submit">Reset password</button>
+          <div class="auth-form-links">
+            <button type="button" id="auth-resend-reset">Send a new recovery code</button>
+            <button type="button" data-auth-view="login">Back to sign in</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="practice-modal" hidden>
+      <section class="practice-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Close dialog">×</button>
+        <div class="modal-icon">✦</div>
+        <span class="card-overline">YOUR FIRST STEP</span>
+        <h2 id="modal-title">What would you like to practice?</h2>
+        <p>Pick a skill to get a feel for your next focused session.</p>
+        <div class="modal-skills">
+          <button type="button" data-modal-skill="Listening"><span>♫</span>Listening <i>↗</i></button>
+          <button type="button" data-modal-skill="Reading"><span>▤</span>Reading <i>↗</i></button>
+          <button type="button" data-modal-skill="Writing"><span>✎</span>Writing <i>↗</i></button>
+          <button type="button" data-modal-skill="Speaking"><span>◖</span>Speaking <i>↗</i></button>
+        </div>
+        <p class="modal-note">Free to start · No credit card needed</p>
+      </section>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

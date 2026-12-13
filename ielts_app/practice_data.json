@@ -1,0 +1,269 @@
+{
+  "writing": [
+    {
+      "id": "w-task2-community-service",
+      "type": "Task 2 (Essay)",
+      "category": "Academic & General",
+      "topic": "Society & Education",
+      "title": "Compulsory Community Service for High School Students",
+      "timeLimitMinutes": 40,
+      "minWords": 250,
+      "prompt": "Some people believe that unpaid community service should be a compulsory part of high school programmes (for example, working for a charity, improving the neighbourhood, or teaching sports to younger children). To what extent do you agree or disagree?",
+      "guidelines": [
+        "Give reasons for your answer and include relevant examples from your knowledge or experience.",
+        "Structure your response with a clear introduction, two well-developed body paragraphs, and a balanced conclusion.",
+        "Maintain formal academic style and accurate grammatical structures."
+      ],
+      "modelAnswer": "In recent years, the debate surrounding whether community service should be mandated in secondary education curricula has intensified. While critics argue that compulsory volunteerism contradicts the altruistic essence of charity, I firmly agree that integrating unpaid community work into high school programmes imparts indispensable real-world competencies and nurtures civic responsibility.\n\nPrimarily, engaging in structured volunteer initiatives exposes adolescents to societal realities beyond their academic environment. Many students remain sheltered within digital spaces or rigorous exam-oriented routines; volunteering in food banks, elderly care centres, or environmental restoration projects bridges this gap. For instance, high schoolers who tutor underprivileged children not only reinforce their own interpersonal and communicative abilities but also cultivate deep empathy. Such experiential learning cannot be replicated within traditional classroom settings and substantially enhances tertiary educational prospects.\n\nFurthermore, mandatory community involvement fosters a sense of collective accountability and social cohesion. Adolescence is a formative period during which social consciousness takes shape. When schools actively require learners to contribute to local neighbourhoods, it counteracts growing trends of self-absorption and insularity. Even though sceptics claim that compulsory participation may breed resentment, structured guidance and diverse volunteer choices typically transform reluctant adolescents into intrinsically motivated participants.\n\nIn conclusion, making community service a compulsory graduation criterion provides multifaceted benefits that far outweigh administrative concerns. It equips young adults with vital emotional maturity while simultaneously uplifting local communities. Educational authorities worldwide should therefore embrace this initiative as a cornerstone of holistic modern schooling.",
+      "modelBand": 9
+    },
+    {
+      "id": "w-task1-acad-renewable-energy",
+      "type": "Task 1 (Academic)",
+      "category": "Academic",
+      "topic": "Environment & Energy",
+      "title": "Renewable Electricity Generation (2010 - 2020)",
+      "timeLimitMinutes": 20,
+      "minWords": 150,
+      "prompt": "The graph and table below illustrate the proportion of electricity produced from renewable resources (wind, solar, hydro) across four European countries—Germany, Spain, Sweden, and the UK—between 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "guidelines": [
+        "Write at least 150 words.",
+        "Provide an overview highlighting overall upward trends and country leaders.",
+        "Do not include personal opinions or external speculation."
+      ],
+      "modelAnswer": "The bar chart and table provide a comparative analysis of the proportion of electricity generated from renewable sources in four European nations (Germany, Spain, Sweden, and the United Kingdom) from 2010 to 2020.\n\nOverall, it is evident that all four countries experienced substantial upward trajectories in their renewable electricity production over the decade. Sweden consistently maintained the highest renewable share throughout the period, whereas the United Kingdom registered the most dramatic percentage expansion.\n\nIn 2010, Sweden led the cohort with approximately 48% of its electricity derived from renewables, followed by Spain at 32%, Germany at 17%, and the UK lagging behind at just 7%. By 2015, Sweden's output had climbed steadily to 54%, while Spain and Germany advanced to 37% and 30% respectively. During this initial half-decade, the UK more than doubled its clean energy generation to roughly 22%.\n\nBy 2020, Sweden preserved its dominant standing, exceeding 62%. Notably, the United Kingdom experienced an exceptional surge, reaching 43% and surpassing Spain (which plateaued at 40%). Germany achieved a commendable 46%, occupying second place overall. In summary, all four economies transitioned considerably toward sustainable power generation, with the UK demonstrating the swiftest decadal acceleration.",
+      "modelBand": 9
+    },
+    {
+      "id": "w-task1-gen-hotel-item",
+      "type": "Task 1 (General)",
+      "category": "General Training",
+      "topic": "Travel & Services",
+      "title": "Formal Letter: Left Personal Item at Hotel",
+      "timeLimitMinutes": 20,
+      "minWords": 150,
+      "prompt": "You recently stayed at a hotel and realised after returning home that you left an important personal item in your room.\n\nWrite a letter to the hotel manager. In your letter:\n- State the details of your stay (dates, room number)\n- Describe the lost item and specify exactly where you think you left it\n- Explain what you would like the manager to do to help return the item to you.",
+      "guidelines": [
+        "Write at least 150 words.",
+        "Use appropriate formal letter salutations and tone (e.g. Dear Mr./Ms. [Name] or Dear Hotel Manager)."
+      ],
+      "modelAnswer": "Dear Hotel Manager,\n\nI am writing to seek your assistance regarding a personal possession that I inadvertently left behind following my recent stay at your establishment.\n\nI was registered in Room 412 from November 20th to November 24th under the reservation name of Alex Mercer. My stay was thoroughly enjoyable; however, upon unpacking at home yesterday afternoon, I discovered that my black leather document wallet was missing.\n\nThe item in question is a slim, zip-around folio approximately 20 by 15 centimetres in size, containing my international driver's license and several business cards. I believe I placed it on the upper shelf of the bedside wardrobe adjacent to the digital safe, as I recall retrieving my passport from that location immediately before departure.\n\nCould you kindly have your housekeeping supervisor inspect the room to locate this wallet? If found, I would be most grateful if you could arrange for it to be securely dispatched via courier to my residential address, the expenses of which I will gladly reimburse. Please contact me at your earliest convenience via email or mobile phone.\n\nThank you for your prompt attention to this urgent matter.\n\nYours sincerely,\nAlex Mercer",
+      "modelBand": 9
+    }
+  ],
+  "speaking": [
+    {
+      "id": "sp-test-1",
+      "title": "Speaking Test 1: Hometown, Life Decisions & Future Society",
+      "part1": {
+        "title": "Part 1: Introduction & Familiar Topics (4-5 minutes)",
+        "topic": "Hometown, Accommodation & Daily Habits",
+        "questions": [
+          {
+            "question": "Good morning. Can you tell me your full name and what I should call you?",
+            "sampleAnswer": "My name is Alex Morgan, but please call me Alex. It is nice to meet you."
+          },
+          {
+            "question": "Where is your hometown, and what do you enjoy most about living there?",
+            "sampleAnswer": "I come from a coastal town in the north of England. I particularly enjoy the sense of community there; people know their neighbours, and the seafront is a lovely place to unwind after work."
+          },
+          {
+            "question": "Has your hometown changed much over the last ten years?",
+            "sampleAnswer": "Yes, quite noticeably. The town centre has become more pedestrian-friendly, and several independent cafes have opened. Although the changes have made it livelier, I hope the council continues to protect its historic buildings."
+          },
+          {
+            "question": "Do you prefer living in a house or an apartment, and why?",
+            "sampleAnswer": "At the moment, I would prefer an apartment because it is usually easier to maintain and tends to be close to public transport. A house would offer more space, but convenience matters more to me at this stage of my life."
+          },
+          {
+            "question": "How do you usually spend your mornings before starting your main work or study?",
+            "sampleAnswer": "I try to keep my mornings fairly calm. I have breakfast, check what I need to do that day, and then walk for a few minutes if the weather allows. That routine helps me feel organised rather than rushing straight into work."
+          }
+        ]
+      },
+      "part2": {
+        "title": "Part 2: Individual Long Turn / Cue Card (3-4 minutes)",
+        "prepTimeSeconds": 60,
+        "speakTimeSeconds": 120,
+        "cueCard": {
+          "prompt": "Describe an important decision you made that had a positive impact on your life.",
+          "bulletPoints": [
+            "What the decision was and when you made it",
+            "What options or alternatives you considered",
+            "Why making this choice was challenging or significant",
+            "And explain how this decision positively influenced your personal or professional path."
+          ],
+          "sampleAnswer": "One important decision I made was to take a part-time course in web design while I was working in retail. I made that choice about three years ago, after realising that I wanted a career with more opportunities to solve practical problems. I considered studying full-time, but that would have meant giving up a steady income, so evening classes felt like a sensible compromise. It was challenging to manage work, study, and family commitments at once. However, the course gave me a portfolio and the confidence to apply for junior roles. I now work in a small design team, and the experience has taught me that gradual, consistent steps can lead to meaningful change."
+        }
+      },
+      "part3": {
+        "title": "Part 3: Two-Way Analytical Discussion (4-5 minutes)",
+        "topic": "Decision Making, Personal Independence & Societal Influences",
+        "questions": [
+          {
+            "question": "Do you believe that young people today face more difficult choices than earlier generations did?",
+            "sampleAnswer": "In some ways, yes. Young people have access to more career and lifestyle options, which can be liberating but also overwhelming. Social media adds pressure because people constantly compare their progress with others. That said, earlier generations faced serious economic and social constraints, so I would not say life was necessarily easier for them."
+          },
+          {
+            "question": "To what extent should parents influence the major life decisions of their adult children?",
+            "sampleAnswer": "Parents can offer valuable advice because they have more life experience, but the final decision should belong to the adult child. For example, a parent might point out financial risks that a young person has overlooked. However, listening to advice is different from being controlled, and people need room to learn from their own choices."
+          },
+          {
+            "question": "How has digital technology and social media impacted the way people make everyday purchasing choices?",
+            "sampleAnswer": "It has made shopping both faster and more complicated. People can compare prices and read reviews in seconds, which helps them make informed decisions. At the same time, targeted adverts and influencer posts can encourage impulse buying. I think consumers benefit from the convenience, provided they pause to check whether a product genuinely meets their needs."
+          },
+          {
+            "question": "Why do some individuals find it so difficult to make quick, firm decisions in high-pressure situations?",
+            "sampleAnswer": "One reason is that pressure makes people focus on the possibility of making a mistake rather than on the information available to them. They may also have too many options and not enough time to compare them. In my view, practising decision-making in lower-stakes situations can help people stay calmer when the consequences are more serious."
+          }
+        ]
+      }
+    }
+  ],
+  "reading": [
+    {
+      "id": "read-test-1",
+      "title": "Academic Reading Test: Urban Canopies and Sustainable Architecture",
+      "passageTitle": "The Secret Life of Urban Forests",
+      "timeLimitMinutes": 20,
+      "passage": "PARAGRAPH A\nAcross the globe, metropolitan hubs are wrestling with an intensifying environmental dilemma known as the \"urban heat island\" effect. Concrete, tarmac, and structural glass absorb diurnal solar radiation and slowly re-radiate it overnight, turning densely built downtown sectors into heat traps that can be up to 7°C warmer than neighbouring suburban or rural landscapes. In response, municipal planners and environmental researchers are redirecting their gaze toward an ancient, natural ally: the strategic integration of urban canopies and micro-woodlands.\n\nPARAGRAPH B\nThe mechanisms by which city trees mitigate environmental degradation are sophisticated. Beyond offering physical shade that prevents direct sunbeams from heating rooftops and pavements, trees engage in transpiration. A mature leafy tree can evapotranspire hundreds of litres of moisture daily, effectively acting as an organic air conditioning system. Crucially, empirical research conducted by the Zurich Institute for Climate Dynamics demonstrated that planting diverse native canopy trees alongside transportation corridors reduced localized particulate matter (PM2.5) concentrations by up to 24%, as foliage surface areas physically capture airborne pollutants before they enter human lungs.\n\nPARAGRAPH C\nYet, cultivating robust forest networks within contemporary concrete infrastructure is laden with ecological obstacles. Conventional street planting methods have historically condemned saplings to cramped, unoxygenated soil pits surrounded by impermeable pavements. These subterranean barriers starve roots of essential rainwater percolation and fungal symbiosis, shortening the average lifespan of a street tree in central districts to less than fifteen years—a fraction of its natural potential. Innovative arboricultural solutions, such as uncompacted structural soil trenches and modular subterranean cell networks, are now being engineered to allow root architectures to flourish without disrupting utility pipes or subterranean transit conduits.\n\nPARAGRAPH D\nEconomic assessments also paint an increasingly convincing portrait of the return on arboricultural investments. While civil works and upfront nursery procurement require municipal capital, long-term dividends are notable. Studies by urban economists in Singapore and Melbourne confirm that shaded residential avenues reduce domestic air-conditioning electricity expenditure by 15% to 28% during peak summer intervals. Furthermore, tree-lined commercial avenues enjoy measurably higher foot traffic and retail dwell time, generating commercial vitality alongside psychological restoration for pedestrian citizens.",
+      "questions": [
+        {
+          "id": "r1",
+          "type": "tfng",
+          "question": "The urban heat island effect means cities absorb heat during the day and release it during the night.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "correctAnswer": "TRUE",
+          "explanation": "Paragraph A states that 'Concrete, tarmac, and structural glass absorb diurnal solar radiation and slowly re-radiate it overnight'."
+        },
+        {
+          "id": "r2",
+          "type": "tfng",
+          "question": "Suburban areas around cities have the exact same night temperature as downtown cores.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "correctAnswer": "FALSE",
+          "explanation": "Paragraph A explicitly clarifies that downtown sectors can be 'up to 7°C warmer than neighbouring suburban or rural landscapes'."
+        },
+        {
+          "id": "r3",
+          "type": "tfng",
+          "question": "Zurich researchers found that only non-native tree species can reduce airborne particulate matter.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "correctAnswer": "FALSE",
+          "explanation": "Paragraph B says the Zurich study demonstrated that 'planting diverse native canopy trees' reduced particulate matter by up to 24%."
+        },
+        {
+          "id": "r4",
+          "type": "tfng",
+          "question": "Municipalities often lack the budget to water street trees during severe winter droughts.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "correctAnswer": "NOT GIVEN",
+          "explanation": "The passage discusses cramped soil pits and root obstacles, but does not mention municipal winter drought watering budgets."
+        },
+        {
+          "id": "r5",
+          "type": "mcq",
+          "question": "According to Paragraph C, why do trees in traditional street pits often die early?",
+          "options": [
+            "A) They are exposed to excessive amounts of synthetic fertilizer",
+            "B) Compacted soil and impermeable pavement deprive roots of oxygen and water",
+            "C) Underground transit trains cause root vibration damage",
+            "D) Street lights disturb their natural day-night photosynthesis cycle"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Paragraph C notes that cramped unoxygenated soil pits and impermeable pavements starve roots of rainwater and fungal symbiosis, cutting lifespans to under 15 years."
+        },
+        {
+          "id": "r6",
+          "type": "mcq",
+          "question": "Economic research in Singapore and Melbourne showed that tree-shaded residences saw:",
+          "options": [
+            "A) A complete elimination of all heating bills",
+            "B) A 50% drop in total property taxes",
+            "C) A 15% to 28% reduction in domestic air-conditioning electricity usage",
+            "D) Increased roof maintenance expenses"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Paragraph D explicitly documents that 'shaded residential avenues reduce domestic air-conditioning electricity expenditure by 15% to 28% during peak summer intervals'."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "lis-test-1",
+      "title": "IELTS Listening Simulation: Sports Club Registration & Academic Tutorial",
+      "timeLimitMinutes": 15,
+      "sections": [
+        {
+          "sectionNumber": 1,
+          "title": "Section 1: Fitness Club Membership Registration",
+          "context": "A customer inquiries about joining the Greenfield Health & Racquet Club.",
+          "audioTranscript": "Receptionist: Good afternoon, Greenfield Health & Racquet Club. How can I help you today?\nCustomer: Hello there! I'd like to ask about taking out a club membership for myself and my partner.\nReceptionist: Wonderful! I just need to record a few personal particulars first. May I take your full name, please?\nCustomer: Yes, my name is David Thornton. That's T-H-O-R-N-T-O-N.\nReceptionist: Thank you, Mr. Thornton. And your current residential address?\nCustomer: It's 48 Highfield Avenue, in Northwood. Postcode is NW4 7BL.\nReceptionist: Perfect. Now, regarding membership tiers: we offer Bronze, Silver, and Gold. Silver provides unlimited gym access plus swimming pool privileges, which is £45 monthly.\nCustomer: Silver sounds ideal for our schedule. Could you also confirm the weekend opening hours?\nReceptionist: Absolutely. On Saturdays and Sundays, the fitness suites open at 7:00 AM and close at 8:30 PM.\nCustomer: That is very convenient. Thank you!",
+          "questions": [
+            {
+              "id": "l1",
+              "question": "Customer's surname: ________",
+              "correctAnswer": "Thornton",
+              "hint": "Spell the surname exactly as dictated"
+            },
+            {
+              "id": "l2",
+              "question": "Address: 48 ________ Avenue",
+              "correctAnswer": "Highfield",
+              "hint": "Listen for the street name"
+            },
+            {
+              "id": "l3",
+              "question": "Chosen membership package: ________ tier (£45/month)",
+              "correctAnswer": "Silver",
+              "hint": "Package level mentioned by the customer"
+            },
+            {
+              "id": "l4",
+              "question": "Weekend closing time: ________ PM",
+              "correctAnswer": "8:30",
+              "hint": "Time mentioned by receptionist"
+            }
+          ]
+        },
+        {
+          "sectionNumber": 2,
+          "title": "Section 2: Campus Energy Conservation Initiative",
+          "context": "A university tutor reviews recommendations for campus solar installations.",
+          "audioTranscript": "Tutor: Welcome, everyone. Today we are reviewing the campus sustainability proposal. Over the next academic year, our primary objective is to fit solar photovoltaic arrays atop three central structures: the science laboratory, the central library, and the student union. According to engineering calculations, these panels will generate approximately 35% of our campus electrical demand during peak daylight hours. Students will also be able to monitor real-time energy generation using a customized mobile dashboard called EcoCampus.",
+          "questions": [
+            {
+              "id": "l5",
+              "question": "The solar panels are estimated to generate ________% of peak electricity demand.",
+              "correctAnswer": "35",
+              "hint": "Percentage figure stated in the review"
+            },
+            {
+              "id": "l6",
+              "question": "The name of the tracking app for students is ________.",
+              "correctAnswer": "EcoCampus",
+              "hint": "Compound name given to the software tool"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

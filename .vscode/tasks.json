@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "process",
+      "command": "C:\\Users\\Surface PC\\AppData\\Local\\Python\\bin\\python.exe",
+      "args": ["manage.py", "runserver"],
+      "label": "Django: runserver"
+    }
+  ]
+}
